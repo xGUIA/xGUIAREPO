@@ -37,16 +37,16 @@
   },
   "dependencies": {
     "@azure/identity": "^4.10.0",
-    "@modelcontextprotocol/sdk": "1.15.1",
+    "@modelcontextprotocol/sdk": "1.32.2",
     "azure-devops-extension-api": "^4.252.0",
     "azure-devops-extension-sdk": "^4.0.2",
     "azure-devops-node-api": "^15.1.0",
     "yargs": "^17.7.2",
-    "zod": "^3.25.63",
+    "zod": "^4.6.7",
     "zod-to-json-schema": "^3.24.5"
   },
   "devDependencies": {
-    "@modelcontextprotocol/inspector": "^0.16.1",
+    "@modelcontextprotocol/inspector": "^2.18.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^22",
     "eslint-config-prettier": "10.1.5",
